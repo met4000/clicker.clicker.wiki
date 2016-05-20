@@ -1,6 +1,6 @@
 # Clicks
 ***
-Clicks are the "currency" of [clicker clicker](http://vision.scibi.com/clickerclicker). Clicks are originally gained by 'clicking' on the large cursor, located at the top left of the page.
+Clicks are the "currency" of [clicker clicker](http://vision.scibi.com/clickerclicker). Clicks are originally gained by 'clicking' on the large cursor, located at the top left of the page.  
 ![The large cursor](http://rawgit.com/met4000/clicker.clicker/master/cursor1.png)
 
 Progressing on, clicks can be acquired by various towers directly or indirectly:  
