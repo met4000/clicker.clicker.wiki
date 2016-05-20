@@ -9,6 +9,6 @@ The production rate is 1 [clicker](http://github.com/met4000/clicker.clicker/wik
 As of [v1.2](http://github.com/met4000/clicker.clicker/releases/tags/v1.2), clackers have no upgrades.
 
 ***
-Information last updated at [v1.2](http://github.com/met4000/clicker.clicker/releases/tags/v1.2)
+Information last updated at [v1.2](http://github.com/met4000/clicker.clicker/releases/tag/v1.2)
 ***
 \[1\]\: "Production Costs" are planned to be implemented into the next stable release. The current most likely amount is 20 [clicks](http://github.com/met4000/clicker.clicker/wiki/Clicks).
