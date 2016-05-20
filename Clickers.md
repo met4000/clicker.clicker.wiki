@@ -7,7 +7,7 @@ Clickers are the cheapest [tower](http://github.com/met4000/clicker.clicker/wiki
 3. Sheet Plastic \[1\] Clickers - 2500c - Clickers are twice as efficient
 
 ***
-Information last updated at [v1.2](http://github.com/met4000/clicker.clicker/releases/tags/v1.2)
+Information last updated at [v1.2](http://github.com/met4000/clicker.clicker/releases/tag/v1.2)
 ***
 
 \[1\]\: Sheet Plastic Clickers are a "plastic tier" upgrade; part of a not implemented tier system.
