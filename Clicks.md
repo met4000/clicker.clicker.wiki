@@ -10,5 +10,5 @@ Clicks can be acquired by various [towers](http://github.com/met4000/clicker.cli
 [Autoclick](http://github.com/met4000/clicker.clicker/wiki/Autoclick) also produces clicks, and counts as clicking on the large cursor.
 
 ***
-Information last updated at [v1.2](http://github.com/met4000/clicker.clicker/releases/tags/v1.2)
+Information last updated at [v1.2](http://github.com/met4000/clicker.clicker/releases/tag/v1.2)
 ***
