@@ -7,6 +7,6 @@ Cursors are the second cheapest [tower](http://github.com/met4000/clicker.clicke
 3. Sheet Plastic \[1\] Cursors - 50000c - Cursors are twice as efficient
 
 ***
-Information last updated at [v1.2](http://github.com/met4000/clicker.clicker/releases/tags/v1.2).
+Information last updated at [v1.2](http://github.com/met4000/clicker.clicker/releases/tag/v1.2).
 ***
 \[1\]\: Sheet Plastic Cursors are a "plastic tier" upgrade; part of a not implemented tier system.
