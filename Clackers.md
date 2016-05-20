@@ -6,5 +6,5 @@ Clackers, unlike [clickers](http://github.com/met4000/clicker.clicker/wiki/Click
 The production rate is 1 [clicker](http://github.com/met4000/clicker.clicker/wiki/Clickers) per clacker per minute.
 
 ***
-Information last updated at v1.2
+##### Information last updated at v1.2
 ***
