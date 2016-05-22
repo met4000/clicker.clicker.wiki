@@ -1,5 +1,5 @@
 # Autoclick
-Autoclick is a 'self-upgrade' that is best explained as "upgrading the user/player". Part of the 'generic' upgrades \[1\], autoclick enables the user/player to "autoclick" - it disables normal clicking (clicking on the large cursor (see [clicks](http://github.com/met4000/clicker.clicker/wiki/Clicks)), but 'autoclicks' at 2 cps (at default). Upgrading increases autoclick speed.
+Autoclick is a 'self-upgrade' that is best explained as "upgrading the user/player". Part of the 'generic' upgrades \[1\], autoclick enables the user/player to "autoclick" - it disables normal clicking (clicking on the large cursor (see [clicks](http://github.com/met4000/clicker.clicker/wiki/Clicks))), but 'autoclicks' at 2 cps (at default). Upgrading increases autoclick speed.
 
 ## Upgrades
 Autoclick is part of the 'generic' upgrades \[1\], and so does not strictly have its own upgrade "tree". The 'generic' upgrades to do with autoclick are:  
